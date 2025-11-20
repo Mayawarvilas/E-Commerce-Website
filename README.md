@@ -2,3 +2,8 @@ This project is a fully responsive E-Commerce website built using pure HTML and 
 <br>
 
 Author : Mayawar Vilas
+<br>
+
+Step1 : Open This Repo in code editor
+<br>
+Step2 : Run The Project1.html file
